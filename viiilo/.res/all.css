@@ -125,7 +125,7 @@ del.correct-maxpoints {
 }
 
 .exam-answer {
-	border-bottom: 1px solid;
+	border-bottom: 1px dotted;
 	min-height: 1em;
 	width: 100%;
 }
