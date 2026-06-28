@@ -2,7 +2,7 @@
 @name      youtube.css
 @namespace https://twilczynski.com/usercss
 @author    tomasz86 <twilczynski@mailbox.org> (https://twilczynski.com)
-@version   1.1.5
+@version   1.1.6
 @updateURL https://twilczynski.com/usercss/youtube.user.css
 ==/UserStyle== */
 
@@ -20,8 +20,8 @@
 	.ytp-watch-later-button { display: none !important; }
 
 	/* Keep progress bar always visible. */
-	.ytp-chrome-bottom { opacity: 1 !important; }
-	.playing-mode:not(:hover) > .ytp-chrome-bottom > .ytp-progress-bar-container { opacity: 0 !important }
+	/* .ytp-chrome-bottom { opacity: 1 !important; } */
+	/* .playing-mode:not(:hover) > .ytp-chrome-bottom > .ytp-progress-bar-container { opacity: 0 !important } */
 
 	/* Always show volume bar. */
 	.ytp-volume-panel {
