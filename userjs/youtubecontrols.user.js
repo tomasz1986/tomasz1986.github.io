@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Youtube Controls Always Visible
 // @author       Tomasz Wilczyński
-// @version      1.0.3
+// @version      1.0.4
 // @updateURL    https://twilczynski.com/userjs/youtubecontrols.user.js
 // @match        *://www.youtube.com/*
 // @match        *://www.youtube-nocookie.com/*
@@ -36,16 +36,16 @@
 		// Progress bar
 		var percentagePlayed = video.currentTime / video.duration
 		var progressBar = document.querySelector('.ytp-play-progress')
-		progressBar.style = `left: 0px; transform: scaleX(${percentagePlayed})`
+		// progressBar.style = `left: 0px; transform: scaleX(${percentagePlayed})`
 
 		// Scrubber button
 		var scrubberButton = document.querySelector('.ytp-scrubber-container')
-		scrubberButton.style = `left: 0px; transform: translateX(${percentagePlayed * video.offsetWidth}px)`
+		// scrubberButton.style = `left: 0px; transform: translateX(${percentagePlayed * video.offsetWidth}px)`
 
 		// Buffered bar
 		var percentageBuffered = video.buffered.end(0) / video.duration
 		var bufferedBar = document.querySelector('.ytp-load-progress')
-		bufferedBar.style = `left: 0px; transform: scaleX(${percentageBuffered})`
+		// bufferedBar.style = `left: 0px; transform: scaleX(${percentageBuffered})`
 	}, 10)
 
 	// Source - https://stackoverflow.com/a/65586795
