@@ -1,10 +1,13 @@
 // ==UserScript==
 // @name         Youtube Controls Always Visible
-// @version      1.0.2
 // @author       Tomasz Wilczyński
+// @version      1.0.3
+// @updateURL    https://twilczynski.com/userjs/youtubecontrols.user.js
 // @match        *://www.youtube.com/*
 // @match        *://www.youtube-nocookie.com/*
 // ==/UserScript==
+
+
 
 (function() {
 	'use strict';
@@ -12,7 +15,7 @@
 	setInterval(() => {
 		// Keep controls visible
 		var container = document.getElementById('movie_player');
-		container.classList.remove('ytp-autohide');
+		// container.classList.remove('ytp-autohide');
 
 		// Getting played time
 		var video = document.querySelector('.video-stream');
