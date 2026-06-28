@@ -2,7 +2,7 @@
 @name      youtube.css
 @namespace https://twilczynski.com/usercss
 @author    tomasz86 <twilczynski@mailbox.org> (https://twilczynski.com)
-@version   2.1.0
+@version   2.1.1
 @updateURL https://twilczynski.com/usercss/youtube.user.css
 ==/UserStyle== */
 
@@ -21,7 +21,7 @@
 	#custom-vol-slider {
 		opacity: .75 !important;
 		pointer-events: auto !important;
-		width: 220px !important;
+		width: 110px !important;
 	}
 
 	player-middle-controls {
