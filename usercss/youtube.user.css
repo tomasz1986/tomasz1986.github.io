@@ -1,0 +1,66 @@
+/* ==UserStyle==
+@name      youtube.css
+@namespace https://twilczynski.com/usercss
+@author    tomasz86 <twilczynski@mailbox.org> (https://twilczynski.com)
+@version   3.1.1
+@updateURL https://twilczynski.com/usercss/youtube.user.css
+==/UserStyle== */
+
+@-moz-document domain("youtube.com"), domain("youtube-nocookie.com") {
+	/* Top bar */
+	.ytwPlayerTopControlsTopMiddleHidden {
+		display: flex !important;
+	}
+
+	/* Play/Pause button */
+	player-middle-controls {
+		top: calc(100% - 30px) !important;
+	}
+	.player-controls-content {
+		visibility: visible !important;
+	}
+	.player-controls-middle-core-buttons > div:first-child,
+	.player-controls-middle-core-buttons > div:last-child {
+		display: none !important;
+	}
+	.player-control-play-pause-icon.icon-button {
+		height: 48px !important;
+		width: 48px !important;
+	}
+	.player-control-play-pause-icon.icon-button > c3-icon {
+		height: 28px !important;
+		width: 28px !important;
+	}
+
+	/* Embedded player bottom controls */
+	.fullscreen-action-menu { display: none !important; }
+
+	/* Embedded player volume control */
+	.ytdVolumeControlsVolumeControlsContainer {
+		gap: 0 !important;
+		pointer-events: all !important;
+	}
+	.ytdVolumeControlsSliderContainer {
+		bottom: 8px !important;
+		height: 40px !important;
+		min-height: 40px !important;
+		opacity: 1 !important;
+		overflow: visible !important;
+		padding: 0 !important;
+		position: fixed !important;
+		right: 30px !important;
+		transform: none !important;
+		visibility: visible !important;
+		width: 133px !important;
+	}
+
+	/* Embedded player progress bar */
+	.player-controls-bottom-right {
+		display: none !important;
+	}
+
+	/* Duration and chapters */
+	.player-controls-bottom {
+		bottom: 8px !important;
+	}
+}
