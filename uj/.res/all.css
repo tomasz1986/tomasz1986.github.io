@@ -8,16 +8,19 @@ address,blockquote,body,center,dd,dir,div,dl,dt,fieldset,form,frame,frameset,h1,
    accessible.html
    ========================================================================== */
 
-:link{color:#00f;display:inline-block}:link:focus{background-color:#00f;color:#fff}:link:hover{background-color:#00f;color:#fff}:link:active{background-color:#9d0000;color:#fff}:visited{color:#8a008a;display:inline-block}:visited:focus{background-color:#8a008a;color:#fff}:visited:hover{background-color:#8a008a;color:#fff}:visited:active{background-color:#9d0000;color:#fff}abbr[title]{cursor:help;display:inline-block}:link abbr,:visited abbr{cursor:pointer}body{color:#000;background-color:#fff;font-family:sans-serif;line-height:1.75;line-height:calc(150% + .625vw);margin:auto;max-width:80em;padding:.5em}html{overflow-y:scroll}img{max-width:100%}table{border-collapse:collapse}td,th{border:1px solid #000}code,kbd,pre,samp,tt{font-family:monospace,monospace}
+html{overflow-y:scroll}body{color:#000;background-color:#fff;font-family:sans-serif;line-height:1.75;line-height:calc(150% + .625vw);margin:auto;max-width:80em;padding:.5em}abbr{cursor:help}:link,:visited,abbr{display:inline-block}:link{color:#00f}:visited{color:#8a008a}:link:active,:link:focus,:link:hover,:visited:active,:visited:focus,:visited:hover{color:#fff}:link:focus,:link:hover{background-color:#00f}:visited:focus,:visited:hover{background-color:#8a008a}:link:active,:visited:active{background-color:#9d0000}:link abbr,:visited abbr{cursor:pointer}img{max-width:100%}table{border-collapse:collapse}td,th{border:1px solid #000}@media(prefers-color-scheme:dark){body{color:#fff;background-color:#000}td,th{border:1px solid #fff}}
 
 /* ==========================================================================
    Document specific styles
    ========================================================================== */
 
-address { font-style: normal; }
-address > hr { border: 0; }
+#lang-en:not(:target) .lang-en { display: none; }
+#lang-en:target .lang-pl { display: none; }
 
 body { margin-bottom: .84em; }
+
+address { font-style: normal; }
+address hr { border: 0; }
 
 /* blockquote { */
 	/* border: 1px solid rgb(0,0,0); */
@@ -43,124 +46,59 @@ code,
 	word-break: break-word;
 }
 
-.completed { text-decoration:line-through; }
-
-dfn,
-.dfn {
-	font-style: normal;
-	font-weight: bolder;
-}
-
-h1 {
-	/* line-height:1.75; */vocabularySearch
-	/* line-height:calc(150% + .625vw); */
-}
-
-h5,
-h6 { font-size: inherit; }
-
-.hidden { display: none; }
-
 hr { border-top: 1px solid; }
 hr.homework {
 	border-width: 2px;
 	border-color: red;
 }
 
-ol,
-ul {
-	margin-left: 1.25em;
-	padding-left: 0;
-}
-.column-list {
-	column-count: 4;
-	column-gap: 1.5em;
-}
-.column-list-2 {
-	column-count: 2;
-}
-.table-of-contents { margin-left: 0; }
-.table-of-contents,
-.table-of-contents ul { list-style-type: none; }
-
-img {
-	border: 1px solid;
-	max-width: 100%;
-}
-sup { line-height: 0; }
-
-table { margin: 1.12em 0; }
-
-tr {
-	height: 1.75em;
-	height: calc(1.5em + .625vw)
-}
-
-td,
-th {
-	padding: .25em;
-	text-align: center;
-}
-
 summary { cursor: pointer; }
 dd > details > summary,
 li > details > summary { display: inline; }
-
-.correct { color: red; }
-del.correct {
-	color: inherit;
-	text-decoration-color: red;
-}
-
-.correct-maxpoints { color: green; }
-del.correct-maxpoints {
-	color: inherit;
-	text-decoration-color: green;
-}
 
 /* .exam-question { max-width: 40em; } */
 .exam-question-multianswer {
 	list-style-type: none;
 	margin-left: 0;
 }
-
 .exam-answer {
 	border-bottom: 1px dotted;
 	min-height: 1em;
 	width: 100%;
 }
 
-.hanja > li + li { padding-top: 1em; }
+.site-heading > h1,
+.language-switcher,
+.language-switcher > li { display: inline-block; }
 
-.h2 {
-	font-size: 1.5em;
-	font-weight: bolder;
-	margin: .75em 0 0;
-}
-.h3 {
-	font-size: 1.17em;
-	font-weight: bolder;
-	margin: .83em 0 0;
-}
+.language-switcher { text-align: right; }
+.site-heading > h1,
+.language-switcher { width: 50%; }
 
-.infolist {
-	list-style-type: none;
+.language-switcher {
 	margin-left: 0;
+	vertical-align: bottom;
 }
+.language-switcher :link { text-decoration: none; }
+.language-switcher :visited { color: rgb(0,0,255); }
+.language-switcher :visited:focus,
+.language-switcher :visited:hover,
+.language-switcher :visited:active { color: rgb(255,255,255); }
+.language-switcher :visited:focus,
+.language-switcher :visited:hover { background-color: rgb(0,0,255); }
 
-.flatlist > li {
-	display: inline-block;
-	padding: 0 .25em;
-}
+.hidden { display: none; }
 
-.topik-textbox {
-	border: 1px solid;
-	padding: .25em .5em;
-	text-indent: 1em;
+.textbook { display: table; }
+.textbook > div {
+	display: table-cell;
+	vertical-align: top;
 }
-.topik-textbox > p { margin: 0; }
+.textbook > div:first-child { padding-right: 1.5em; }
 
 .translate { border: medium solid red; }
+
+.sample-topics { font-style: italic; }
 
 /* Multimedia
    ========================================================================== */
@@ -210,40 +148,52 @@ object { border: 1px solid rgb(0,0,0); }
 	transform: translateX(-50%);
 }
 
-
-/* Home page
+/* Lists
    ========================================================================== */
 
-.site-heading > h1,
-.language-switcher,
-.language-switcher > li { display: inline-block; }
-
-.language-switcher {
-	margin-left: .625em;
-	vertical-align: bottom;
-}
-.language-switcher > li + li { margin-left: .3125em; }
-.language-switcher > li > :link { text-decoration: none; }
-
-.home h2,
-.home .h2 {
-	border-top: 1px solid rgb(0,0,0);
-	padding-top: .75em;
-}
-.home h2.homework,
-.home .h2.homework {
-	border-width: 3px;
-	border-color: red;
+ol,
+ul {
+	margin-left: 1.25em;
+	padding-left: 0;
 }
 
-.textbook { display: table; }
-.textbook > div {
-	display: table-cell;
-	vertical-align: top;
+.column-list {
+	column-count: 4;
+	column-gap: 1.5em;
 }
-.textbook > div:first-child { padding-right: 1.5em; }
+.column-list-2 { column-count: 2; }
 
-.sample-topics { font-style: italic; }
+.infolist {
+	list-style-type: none;
+	margin-left: 0;
+}
+
+.flatlist > li {
+	display: inline-block;
+	padding: 0 .25em;
+}
+
+.hanja > li + li { padding-top: 1em; }
+
+.table-of-contents { margin-left: 0; }
+.table-of-contents,
+.table-of-contents ul { list-style-type: none; }
+
+/* Tables
+   ========================================================================== */
+
+table { margin: 1.12em 0; }
+
+tr {
+	height: 1.75em;
+	height: calc(1.5em + .625vw)
+}
+
+td,
+th {
+	padding: .25em;
+	text-align: center;
+}
 
 .class-schedule-container { overflow: auto; }
 .class-schedule {
@@ -254,9 +204,7 @@ object { border: 1px solid rgb(0,0,0); }
 .class-schedule > thead,
 .class-schedule > tbody { border: 2px solid;}
 .schedule-exam,
-th.schedule-exam {
-	background-color: rgb(239,154,154);
-}
+th.schedule-exam { background-color: rgb(239,154,154); }
 th.schedule-exam { font-weight: normal; }
 .schedule-lecture { background-color: rgb(255,245,157); }
 .schedule-presentation { background-color: rgb(165,214,167); }
@@ -281,6 +229,67 @@ th.schedule-exam { font-weight: normal; }
 	background-color: rgb(238,238,238);
 	width: 20%;
 }
+
+/* Text
+   ========================================================================== */
+
+dfn,
+.dfn {
+	font-style: normal;
+	font-weight: bolder;
+}
+
+h1 {
+	/* line-height:1.75; */
+	/* line-height:calc(150% + .625vw); */
+}
+
+.h2 {
+	font-size: 1.5em;
+	font-weight: bolder;
+	margin: .75em 0 0;
+}
+.home h2,
+.home .h2 {
+	border-top: 1px solid rgb(0,0,0);
+	padding-top: .75em;
+}
+.home h2.homework,
+.home .h2.homework {
+	border-width: 3px;
+	border-color: red;
+}
+
+.h3 {
+	font-size: 1.17em;
+	font-weight: bolder;
+	margin: .83em 0 0;
+}
+
+h5,
+h6 { font-size: inherit; }
+
+sup { line-height: 0; }
+
+.completed { text-decoration: line-through; }
+
+.correct { color: red; }
+del.correct {
+	color: inherit;
+	text-decoration-color: red;
+}
+.correct-maxpoints { color: green; }
+del.correct-maxpoints {
+	color: inherit;
+	text-decoration-color: green;
+}
+
+.topik-textbox {
+	border: 1px solid;
+	padding: .25em .5em;
+	text-indent: 1em;
+}
+.topik-textbox > p { margin: 0; }
 
 /* Słowniczek
    ========================================================================== */
