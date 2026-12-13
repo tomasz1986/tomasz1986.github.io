@@ -17,7 +17,7 @@
 			var url = new URL(window.location);
 			var videoTitle = document.createElement("textarea");
 			videoTitle.innerHTML = url.searchParams.get("title");
-			document.title = videoTitle.value + "- YouTube";
+			document.title = videoTitle.value + " - YouTube";
 			var videoId = url.searchParams.get("id");
 			var videoUrl = "https://www.youtube-nocookie.com/embed/" + videoId + "?playlist=" + videoId + "&amp;loop=1" + "&amp;autoplay=1";
 			<!-- var videoUrl = "https://www.youtube.com/watch?v=" + videoId + "?playlist=" + videoId + "&amp;loop=1" + "&amp;autoplay=1" + "&amp;mode=theatre"; -->
