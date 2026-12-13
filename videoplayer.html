@@ -8,8 +8,12 @@
 		div { height:100%; overflow:hidden; resize:both; width:100% }
 		object { height:100%; width:100% }
 	</style>
+</head><body>
+	<div>
+		<object type="text/html"></object>
+	</div>
 
-	<script defer>
+	<script>
 		(function () {
 			var url = new URL(window.location);
 			var videoTitle = document.createElement("textarea");
@@ -24,9 +28,5 @@
 			<!-- window.location.replace(videoUrl); -->
 		})();
 	</script>
-</head><body>
-	<div>
-		<object type="text/html"></object>
-	</div>
 </body>
 </html>
