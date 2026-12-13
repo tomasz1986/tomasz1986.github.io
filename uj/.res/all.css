@@ -52,7 +52,7 @@ dfn,
 }
 
 h1 {
-	/* line-height:1.75; */
+	/* line-height:1.75; */vocabularySearch
 	/* line-height:calc(150% + .625vw); */
 }
 
@@ -280,4 +280,15 @@ th.schedule-exam { font-weight: normal; }
 .time-table th {
 	background-color: rgb(238,238,238);
 	width: 20%;
+}
+
+/* Słowniczek
+   ========================================================================== */
+
+#vocabularySearch {
+	font-size: 100%;
+	height: 2.25em;
+	margin-left: -.5em;
+	padding-left: .5em;
+	width: 100%;
 }
