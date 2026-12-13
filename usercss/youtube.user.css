@@ -2,27 +2,35 @@
 @name      youtube.css
 @namespace https://twilczynski.com/usercss
 @author    tomasz86 <twilczynski@mailbox.org> (https://twilczynski.com)
-@version   3.1.1
+@version   3.2.0
 @updateURL https://twilczynski.com/usercss/youtube.user.css
 ==/UserStyle== */
 
 @-moz-document domain("youtube.com"), domain("youtube-nocookie.com") {
-	/* Top bar */
+	/* ==========================================================================
+		 YouTube Full
+		 ========================================================================== */
+
+	/* Full player bottom controls */
+	.ytp-chrome-bottom { opacity: 1 !important; }
+
+	/* Full player progress bar */
+	.ytp-autohide .ytp-progress-bar { opacity: 0 !important; }
+
+	/* ==========================================================================
+		 YouTube Embed
+		 ========================================================================== */
+
+	/* Embedded player Top bar */
 	.ytwPlayerTopControlsTopMiddleHidden {
 		display: flex !important;
 	}
 
-	/* Play/Pause button */
-	player-middle-controls {
-		top: calc(100% - 30px) !important;
-	}
-	.player-controls-content {
-		visibility: visible !important;
-	}
+	/* Embeed player Play/Pause button */
+	player-middle-controls { top: calc(100% - 30px) !important; }
+	.player-controls-content { visibility: visible !important; }
 	.player-controls-middle-core-buttons > div:first-child,
-	.player-controls-middle-core-buttons > div:last-child {
-		display: none !important;
-	}
+	.player-controls-middle-core-buttons > div:last-child { display: none !important; }
 	.player-control-play-pause-icon.icon-button {
 		height: 48px !important;
 		width: 48px !important;
@@ -55,12 +63,8 @@
 	}
 
 	/* Embedded player progress bar */
-	.player-controls-bottom-right {
-		display: none !important;
-	}
+	.player-controls-bottom-right { display: none !important; }
 
-	/* Duration and chapters */
-	.player-controls-bottom {
-		bottom: 8px !important;
-	}
+	/* Embedded player Duration and chapters */
+	.player-controls-bottom { bottom: 8px !important; }
 }
