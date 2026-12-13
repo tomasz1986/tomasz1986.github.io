@@ -1,15 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<style>
-			html { height:100% }
-			body { height:100%; margin:0 }
-			div { height:100%; overflow:hidden; resize:both; width:100% }
-			object { height:100%; width:100% }
-		</style>
-	</head>
-<body>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="height=device-height, width=device-width, initial-scale=1">
+	<meta name="robots" content="none">
+	<link rel="shortcut icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAABE0lEQVRIx+3WMQsBUBiF4ZsFldVMtatkZDOaFMlGfgglWVRqN6Eyi6JdKimUDRQWwML0eVMWUSCXcnjO6hT41D//fE1EOY3wI4k8amiggyFWWGMDuWGDNZYYooMGasgjCT+Mly/uwADyIUM4zi9uxgTyYSOYFBWCaBJQVAaiSVZRVYgmFUV1IHezekWiCRGD6x0D2oqaQe5m88kprb6IJ/bqgKmidk8NOKdUF7H7nh2wVZS8NEDI/iCSyolY3A+PeG3AZeYLkUhc+Hz8zgD9b4H+D6H+r6H+H6IqRJOy7j+jtKLCEE2C54NkrOsg0XWSjeC4dpQGkEIRdTTRuzhKt3ccpSsM0UUTdRSQQgAm9c8/35IjiV0XBJWz5+UAAAAASUVORK5CYII=">
+
+	<style>
+		html { height:100% }
+		body { height:100%; margin:0 }
+		div { height:100%; overflow:hidden; resize:both; width:100% }
+		object { height:100%; width:100% }
+	</style>
+</head><body>
 	<div>
 		<object type="text/html"></object>
 	</div>
@@ -18,7 +17,7 @@
 			var url = new URL(window.location);
 			var videoTitle = document.createElement("textarea");
 			videoTitle.innerHTML = url.searchParams.get("title");
-			document.title = videoTitle.value;
+			document.title = videoTitle.value + "- YouTube";
 			var videoId = url.searchParams.get("id");
 			var videoUrl = "https://www.youtube-nocookie.com/embed/" + videoId + "?playlist=" + videoId + "&amp;loop=1" + "&amp;autoplay=1";
 			<!-- var videoUrl = "https://www.youtube.com/watch?v=" + videoId + "?playlist=" + videoId + "&amp;loop=1" + "&amp;autoplay=1" + "&amp;mode=theatre"; -->
