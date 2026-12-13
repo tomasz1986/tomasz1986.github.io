@@ -2,7 +2,7 @@
 @name      youtube.css
 @namespace https://twilczynski.com/usercss
 @author    tomasz86 <twilczynski@mailbox.org> (https://twilczynski.com)
-@version   3.3.0
+@version   3.3.1
 @updateURL https://twilczynski.com/usercss/youtube.user.css
 ==/UserStyle== */
 
@@ -26,8 +26,7 @@
 
 	/* Full site recommendations, chat & comments */
 	#secondary,
-	#chat-container,
-	#comments { display: none !important; }
+	#chat-container { display: none !important; }
 
 	/* ==========================================================================
 		 YouTube Embed
