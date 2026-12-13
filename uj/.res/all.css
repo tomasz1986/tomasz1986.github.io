@@ -222,6 +222,7 @@ object { border: 1px solid rgb(0,0,0); }
 	margin-left: .625em;
 	vertical-align: bottom;
 }
+.language-switcher > li + li { margin-left: .3125em; }
 .language-switcher > li > :link { text-decoration: none; }
 
 .home h2,
