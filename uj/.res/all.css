@@ -214,6 +214,16 @@ object { border: 1px solid rgb(0,0,0); }
 /* Home page
    ========================================================================== */
 
+.site-heading > h1,
+.language-switcher,
+.language-switcher > li { display: inline-block; }
+
+.language-switcher {
+	margin-left: .625em;
+	vertical-align: bottom;
+}
+.language-switcher > li > :link { text-decoration: none; }
+
 .home h2,
 .home .h2 {
 	border-top: 1px solid rgb(0,0,0);
